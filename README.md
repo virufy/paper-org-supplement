@@ -10,6 +10,13 @@ This repository contains the statistical appendix for the paper:
 
 ---
 
+## Quick start (dev container)
+
+1. Open the repo in GitHub Codespaces, or in VS Code with the Dev Containers extension ("Reopen in Container").
+2. Dependencies install automatically (R via rocker/r2u:jammy, the CI image).
+3. No secrets are needed for this step; if you add any, keep them in a local `.env` (never committed).
+4. Run: `Rscript sem_analysis_script.r`
+
 ## Contents
 
 This repository includes the following files for the purposes of transparency and reproducibility:
