@@ -1,0 +1,11 @@
+{
+  "name": "paper-org-supplement",
+  "image": "rocker/r2u:jammy",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r"
+      ]
+    }
+  }
+}
