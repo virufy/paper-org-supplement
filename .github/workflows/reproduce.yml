@@ -6,12 +6,15 @@ on:
         description: Tag or ref to reproduce
         default: v1.1.0
 
+permissions:
+  contents: read
+
 jobs:
   reproduce:
     runs-on: ubuntu-latest
     container: rocker/r2u:jammy
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ github.event.inputs.ref || 'v1.1.0' }}
 
@@ -32,7 +35,7 @@ jobs:
           check "Rows remaining: 112"          "N = 112 after consent filtering"
           echo "All key published numbers reproduced in a clean environment."
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: reproduced_output
           path: reproduced_output.txt
